@@ -1,1 +1,1 @@
-Invoke-WebRequest "https://woshub.com/pswindowsupdate-module/" -OutFile "$([environment]::getfolderpath('mydocuments'))\pswindowsupdate-module.html"
+Invoke-WebRequest "https://woshub.com/pswindowsupdate-module/" -OutFile "$([environment]::getfolderpath('mydocuments'))\$(split-path $Site -leaf).html"
