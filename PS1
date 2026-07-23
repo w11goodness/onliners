@@ -1,1 +1,4 @@
 Invoke-WebRequest "https://woshub.com/pswindowsupdate-module/" -OutFile "$([environment]::getfolderpath('mydocuments'))\$(split-path $Site -leaf).html"
+
+VSCode ( Commandpalette  Ctrl+Shift+P shortcuts )
+"ISE Mode"
